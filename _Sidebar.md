@@ -1,1 +1,1 @@
-Download the latest [release](https://github.com/OGResearch/iris4octave/releases)
+Download the latest [release](https://github.com/OGResearch/iris4octave/archive/20170703-beta.zip)
