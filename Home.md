@@ -10,7 +10,7 @@ Download and install the latest official version of GNU Octave from [the officia
 If you are on Windows, it's a good idea to allow creating a desktop shortcut during installation as a simple run of octave.exe does not work in most cases.
 
 ## Other requirements
-It's strongly recommended to install [MikTeX](http://miktex.org) or another TeX distributive available for your OS. This free typesetting system used to produce PDF reports in IRIS.
+It's strongly recommended to install [MikTeX](http://miktex.org) or another TeX distributive available for your OS. This free typesetting system is used to produce PDF reports in IRIS.
 
 ## Installing IRIS for Octave
 **TO BE DONE JUST ONCE**
